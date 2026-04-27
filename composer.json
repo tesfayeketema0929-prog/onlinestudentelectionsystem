@@ -1,0 +1,12 @@
+{
+    "name": "evote/university-e-voting",
+    "description": "University E-Voting System",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^1.29",
+        "phpmailer/phpmailer": "^7.0"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
